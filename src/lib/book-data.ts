@@ -25,16 +25,16 @@ export type BookPage = {
   paragraphs?: string[];
 };
 
-export const bookTitle = "The Luminous Isles";
+export const bookTitle = "Sawanah";
 export const bookSubtitle = "A field journal of the southern ocean";
-export const bookCollection = "The Marlowe Natural History Archive";
+export const bookCollection = "The Sawanah";
 
 export const bookPages: BookPage[] = [
   {
     id: "frontispiece",
     number: 1,
     chapter: "Opening leaves",
-    title: "The Luminous Isles",
+    title: "Sawanah",
     type: "frontispiece",
     eyebrow: "A naturalist’s journal · 1874",
   },

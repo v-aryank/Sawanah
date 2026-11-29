@@ -24,7 +24,7 @@ function PageFrame({
       </div>
       <div className={`page-content page-content-${page.type}`}>{children}</div>
       <div className="page-footer">
-        <span>{side === "left" ? "The Luminous Isles" : "Field Journal · 1874"}</span>
+        <span>{side === "left" ? "Sawanah" : "Field Journal · 1874"}</span>
         <span className="footer-flourish">✳</span>
         <span>{page.number}</span>
       </div>
@@ -226,7 +226,7 @@ function PageContent({ page, onSelectPage }: PageRendererProps) {
             <li><strong>Herschel, John F. W.</strong> <em>A Manual of Scientific Enquiry.</em> London: John Murray, 1859.</li>
             <li><strong>Anonymous.</strong> <em>South Pacific Pilot: Vol. II.</em> Hydrographic Office, 1872.</li>
           </ol>
-          <p className="reference-note">Original journals and specimens are held in the Marlowe Natural History Archive.</p>
+          <p className="reference-note">Original journals and specimens are held in the Sawanah.</p>
         </div>
       );
     case "colophon":
@@ -237,7 +237,7 @@ function PageContent({ page, onSelectPage }: PageRendererProps) {
           <p>This volume was gathered from the field journals, specimens, and loose papers of Edmund Vale’s 1874 voyage aboard the schooner <em>Wren</em>.</p>
           <p>Set in the spirit of the natural history books that first carried these observations home.</p>
           <div className="colophon-mark">✳</div>
-          <p className="colophon-credit">The Marlowe Natural History Archive<br />A record of places, patiently observed</p>
+          <p className="colophon-credit">The Sawanah<br />A record of places, patiently observed</p>
           <p className="end-mark">❧</p>
         </div>
       );
